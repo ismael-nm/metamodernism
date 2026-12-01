@@ -1,0 +1,285 @@
+header {
+    margin: auto;
+}
+
+main {
+    margin-top: 100px;
+    margin-bottom: 100px;
+}
+
+body {
+    background-color: black;
+    margin: auto;
+    width: 90%;
+}
+
+.author-info {
+    display: flex;
+}
+
+.class-info {
+    display: flex;
+}
+
+.center {
+    text-align: center;
+    margin-top: 50px; /* Adjust as needed */
+}
+
+.button {
+    display: inline-block;
+    padding: 10px 20px;
+    font-family: "antonia-variable", sans-serif;
+    font-variation-settings: "opsz" 8, "wght" 300;
+    font-size: 1.5em;
+    line-height: 1.5;
+    text-align: center;
+    border: solid;
+    border-radius: 0px;
+    cursor: pointer;
+}
+
+.button:hover {
+    border-color: yellow;
+}
+
+
+.grid-container {
+    display: grid;
+    grid-template-columns: minmax(75px, 325px) 200px minmax(300px, 3fr);
+    grid-gap: 10px;
+}
+.grid-item {
+    padding: 10px;
+    border-radius: 5px;
+    font-size: 1.5em;
+    color: white;
+    font-family: "articulat-cf", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.grid-item-title {
+    padding: 10px;
+    border-radius: 5px;
+    font-size: 1.5em;
+    color: white;
+    font-family: "articulat-cf", sans-serif;
+    font-weight: 600;
+    font-style: normal;
+}
+
+a {
+    color: yellow;
+}
+
+a:link {
+    text-decoration: wavy underline;
+    text-decoration-thickness: 1px;
+    display: inline-block;
+}
+
+a:visit {
+    text-decoration: wavy underline;
+    text-decoration-thickness: 1px;
+    display: inline-block;
+}
+
+a:hover {
+    color: greenyellow;
+}
+
+a:active {
+    background-color: darkred;
+}
+
+.p-special {
+    text-decoration: wavy underline;
+    text-decoration-thickness: 1px;
+}
+
+h1 {
+    font-family: "antonia-variable", sans-serif;
+    font-variation-settings: "opsz" 10, "wght" 500;
+    font-size: 7rem;
+    color: white;
+    margin-bottom: -15px;
+}
+
+h2 {
+    font-family: "antonia-variable", sans-serif;
+    font-variation-settings: "opsz" 1, "wght" 100;
+    font-size: 2rem;
+    color: white;
+    margin-bottom: -15px;
+}
+
+.h2-d {
+    text-decoration: wavy underline;
+    text-decoration-thickness: 1.8px;
+}
+
+p {
+    font-family: "antonia-variable", sans-serif;
+    font-variation-settings: "opsz" 8, "wght" 300;
+    margin-bottom: 20px;
+    font-size: 1.5em;
+    color: white;
+    line-height: 1.5;
+}
+
+.p-home {
+    margin-top: 200px;
+    font-size: 2em;
+    line-height: 1.5;
+}
+
+q {
+    color: yellow;
+}
+ul {
+    border-width: 0px;
+    border-style: solid;
+    border-color: gray;
+    list-style-type: "\2705";
+}
+
+img {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 30px;
+    border: #000000 10px solid;
+}
+
+.topnav {
+    overflow: hidden;
+    background-color: black;
+}
+
+.topnav a {
+    float: left;
+    color: #f2f2f2;
+    text-align: center;
+    margin-top: 40px;
+    padding: 14px 16px;
+    text-decoration: none;
+    font-size: 1em;
+    font-family: "articulat-cf", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.topnav a:hover {
+    background-color: #ddd;
+    color: black;
+}
+
+.topnav a.split {
+    float: right;
+    color: white;
+}
+
+.container-main {
+    display: grid;
+    grid-template-columns: 0.5fr 1fr;
+    gap: 50px;
+    margin-top: 50px;
+}
+
+.column-page {
+    background-color: #000000;
+    padding: 0px;
+    border-radius: 5px;
+}
+
+.banner-about {
+    background-image: url(./img/childish.png);
+
+    background-size: cover;
+    background-position: center;
+    padding: 100px;
+    position: relative;
+}
+
+.banner-therest {
+    background-image: url(./img/metamodern.png);
+    background-size: cover;
+    background-position: center;
+    padding: 100px;
+    position: relative;
+}
+
+.banner-dalle {
+    background-image: url(./img/hands.png);
+    background-size: cover;
+    background-position: center;
+    padding: 100px;
+    position: relative;
+}
+
+.banner-movies {
+    background-image: url(./img/rocks.png);
+    background-size: cover;
+    background-position: center;
+    padding: 100px;
+    position: relative;
+}
+
+.banner-stoll {
+    background-image: url(./img/stoll.png);
+    background-size: cover;
+    background-position: center;
+    padding: 100px;
+    position: relative;
+}
+
+.banner-paradigm {
+    background-image: url(./img/fable.png);
+    background-size: cover;
+    background-position: center;
+    padding: 100px;
+    position: relative;
+}
+
+.banner-maverick {
+    background-image: url(./img/maverick.png);
+    background-size: cover;
+    background-position: center;
+    height: 200px;
+    padding: 100px;
+    position: relative;
+}
+
+.banner-shoes {
+    background-image: url(./img/shoes.jpeg);
+    background-size: cover;
+    background-position: center;
+    height: 200px;
+    padding: 100px;
+    position: relative;
+}
+
+.banner-vansire {
+    background-image: url(./img/vansire.png);
+    background-size: cover;
+    background-position: center;
+    height: 200px;
+    padding: 100px;
+    position: relative;
+}
+
+footer {
+    margin-top: 150px;
+    font-family: "antonia-variable", sans-serif;
+    font-variation-settings: "opsz" 8, "wght" 300;
+    margin-bottom: 20px;
+    font-size: 1.2em;
+    color: white;
+    line-height: 1.5;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    position: relative;
+}
